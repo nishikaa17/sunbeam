@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JoyBox</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>JoyBox ☀️</h2>
+
+        <nav>
+            <a href="#home">home</a>
+            <a href="#moments">moments</a>
+            <a href="#surprise">surprise</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+
+            <p class="small-text">a tiny corner of the internet ✨</p>
+
+            <h1>
+                Let's make<br>
+                today a little brighter.
+            </h1>
+
+            <p>
+                You don't need a reason to take a little break.
+                Stay for a minute. Something nice might be waiting.
+            </p>
+
+            <button onclick="startJourney()">
+                brighten my day ✨
+            </button>
+
+        </div>
+
+        <div class="sun">
+            ☀️
+        </div>
+
+    </section>
+
+
+    <!-- MOOD -->
+
+    <section id="mood" class="mood-section">
+
+        <h2>First, tell us...</h2>
+
+        <p>How are you feeling right now?</p>
+         <div class="mood-buttons">
+
+            <button onclick="chooseMood('happy')">😊 Happy</button>
+
+            <button onclick="chooseMood('okay')">😐 Just okay</button>
+
+            <button onclick="chooseMood('tired')">😴 Tired</button>
+
+            <button onclick="chooseMood('stressed')">😵 Stressed</button>
+
+        </div>
+
+        <div id="mood-result"></div>
+
+
+
+    </section>
+
+
+    <!-- LITTLE MOMENTS -->
+
+    <section id="moments">
+
+        <h2>Little things matter 🌷</h2>
+
+        <p>Pick one. Don't overthink it.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                🎧
+                <h3>Play a song</h3>
+                <p>Put on the song that always makes you feel something.</p>
+            </div>
+
+            <div class="card">
+                🌿
+                <h3>Step outside</h3>
+                <p>Look at the sky for a few seconds.</p>
+            </div>
+
+            <div class="card">
+                💌
+                <h3>Send a message</h3>
+                <p>Tell someone you appreciate them.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SURPRISE -->
+
+    <section id="surprise">
+
+        <h2>Need a little surprise?</h2>
+
+        <p>Click the button. Let Sunbeam choose something for you.</p>
+
+        <button onclick="surpriseMe()">
+            ✨ surprise me
+        </button>
+
+        <div id="surprise-result"></div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>JoyBox ☀️</h3>
+
+        <p>Come back whenever you need a little light.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
